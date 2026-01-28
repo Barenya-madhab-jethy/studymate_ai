@@ -22,11 +22,6 @@ Algorithm	SuperMemo 2 (Spaced Repetition)
 Visualization	Matplotlib + Charts
 Database	SQLite (with PostgreSQL ready)
 🚀 Quick Start
-1. Installation
-bash
-# Clone repository
-git clone https://github.com/yourusername/micro-learning-srs.git
-cd micro-learning-srs
 
 # Install backend dependencies
 cd backend
